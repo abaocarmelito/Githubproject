@@ -1,2 +1,5 @@
 # Githubproject
-This is a sample code of our GitHub project at learn computer today
+•This is a sample code of our GitHub project at learn computer today
+
+•This is my repository project  clone at learn technology today
+
